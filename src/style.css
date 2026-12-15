@@ -1,16 +1,16 @@
-html,body{
+html,
+body {
   height: 100%;
   margin: 0;
 }
 
-body{
+body {
   overflow: hidden;
   background-color: #05070d;
-
 }
 
-#scene{
+#scene {
   display: block;
-  width:100%;
+  width: 100%;
   height: 100%;
 }
