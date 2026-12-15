@@ -14,3 +14,14 @@ body {
   width: 100%;
   height: 100%;
 }
+#readout {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  color: #cfd8e3;
+  font:
+    13px/1 ui-monospace,
+    Consolas,
+    monospace;
+  pointer-events: none;
+}
